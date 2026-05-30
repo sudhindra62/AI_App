@@ -1,0 +1,27 @@
+{
+  "common": {
+    "welcome": "Welcome to AppForge AI",
+    "dashboard": "Dashboard",
+    "settings": "Settings",
+    "logout": "Logout",
+    "login": "Login",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "create": "Create New",
+    "loading": "Loading..."
+  },
+  "import": {
+    "title": "Import Data",
+    "uploadStep": "Upload File",
+    "mapStep": "Map Columns",
+    "previewStep": "Preview Data",
+    "progressStep": "Import Progress"
+  },
+  "errors": {
+    "unauthorized": "You must be logged in to view this page.",
+    "notFound": "The requested resource was not found.",
+    "serverError": "An unexpected error occurred."
+  }
+}

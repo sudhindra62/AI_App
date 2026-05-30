@@ -1,0 +1,39 @@
+/**
+ * tsconfig.json — AppForge AI TypeScript Configuration
+ *
+ * Key settings:
+ * - strict: true — full strict mode, no implicit any
+ * - Path aliases: @/* → src/*  (clean imports everywhere)
+ * - Target: ES2022 for modern JS features
+ */
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["dom", "dom.iterable", "esnext"],
+    "allowJs": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "preserve",
+    "incremental": true,
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ],
+    "paths": {
+      "@/*": ["./src/*"],
+      "@/ui/*": ["./src/components/ui/*"],
+      "@/config": ["./src/config/index.ts"],
+      "@/types": ["./src/types/index.ts"],
+      "@/utils": ["./src/utils/index.ts"]
+    }
+  },
+  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts"],
+  "exclude": ["node_modules"]
+}
